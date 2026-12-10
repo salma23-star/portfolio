@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamdi Salma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f2fb;
+    --card: #ffffff;
+    --ink: #2f2a45;
+    --muted: #6f6a8a;
+    --lilac: #e6e0f8;
+    --mint: #dff3ec;
+    --accent: #7766d6;
+    --accent-ink: #ffffff;
+    --shadow: 0 8px 30px rgba(90, 75, 160, .08);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a2b;
+      --card: #26233a;
+      --ink: #eeeaf9;
+      --muted: #aaa4c6;
+      --lilac: #35305a;
+      --mint: #23413d;
+      --accent: #a99cf5;
+      --accent-ink: #1c1a2b;
+      --shadow: none;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Nunito", system-ui, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  h1, h2, h3 { margin: 0 0 .5rem; line-height: 1.25; }
+  h1 { font-size: 2.2rem; font-weight: 800; }
+  h2 { font-size: 1.4rem; font-weight: 800; }
+  h3 { font-size: 1.05rem; font-weight: 600; }
+  p { margin: 0 0 1rem; }
+
+  .page { max-width: 640px; margin: 0 auto; padding: 2.5rem 1.2rem 3rem; display: grid; gap: 1.4rem; }
+
+  .card { background: var(--card); border-radius: 24px; padding: 1.8rem; box-shadow: var(--shadow); }
+
+  /* Carte de profil */
+  .profile { text-align: center; padding: 2.4rem 1.8rem; background: linear-gradient(180deg, var(--lilac), var(--card) 75%); }
+  .avatar {
+    width: 96px; height: 96px; margin: 0 auto 1.2rem;
+    border-radius: 50%;
+    background: var(--accent); color: var(--accent-ink);
+    display: grid; place-items: center;
+    font-size: 2rem; font-weight: 800;
+  }
+  .profile .tagline { color: var(--muted); max-width: 26rem; margin: 0 auto 1.4rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; }
+  .btn { padding: .6rem 1.3rem; border-radius: 999px; font-weight: 600; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.soft { background: var(--mint); color: var(--ink); }
+  .btn:hover { filter: brightness(.96); }
+
+  /* Compétences */
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+  .chips li { background: var(--lilac); border-radius: 999px; padding: .25rem .9rem; font-size: .95rem; }
+  .chips li:nth-child(even) { background: var(--mint); }
+
+  /* Parcours */
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.1rem; }
+  .steps li { display: grid; grid-template-columns: 7.5rem 1fr; gap: .8rem; }
+  .steps time { color: var(--muted); font-size: .95rem; padding-top: .1rem; }
+  .steps p { margin: 0; color: var(--muted); }
+
+  /* Projets */
+  .projects { display: grid; gap: .9rem; }
+  .project { background: var(--bg); border-radius: 16px; padding: 1rem 1.2rem; }
+  .project p { margin: 0; color: var(--muted); }
+
+  .contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+
+  footer { text-align: center; color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 480px) {
+    .steps li { grid-template-columns: 1fr; gap: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="card profile" id="accueil">
+    <img class="avatar" src="ma-photo.jpg" alt="Photo de Hamdi Salma">
+    <h1>Hamdi Salma</h1>
+    <p class="tagline">Étudiante en deuxième année en Business Computing à l'ESSECT, passionnée par les bases de données et l'analyse de données.</p>
+    <div class="actions">
+      <a class="btn primary" href="#contact">Me contacter</a>
+      <a class="btn soft" href="#projets">Voir mes projets</a>
+    </div>
+  </header>
+
+  <section class="card" id="apropos">
+    <h2>À propos</h2>
+    <p>Je suis une étudiante en Business Computing, tellement passionnée par le codage, les bases de données et de transformer les données et data en tablaux et bases analytiques. </p>
+    <p>Je suis une personne très curieuse qui aime apprendre constamment de nouvelles choses dans tous les domaines et aspects de la vie; j'apprend vite et je me passionne pour le cinéma, la lecture, la musique ainsi que toute forme d'art.</p>
+  </section>
+
+  <section class="card" id="competences">
+    <h2>Compétences</h2>
+    <ul class="chips">
+      <li>SQL (Oracle)</li>
+      <li>Interrogation de données</li>
+      <li>Modélisation de bases de données</li>
+      <li>Excel</li>
+      <li>C</li>
+      <li>C++</li>
+      <li>Java</li>
+    </ul>
+  </section>
+
+  <section class="card" id="parcours">
+    <h2>Parcours</h2>
+    <ul class="steps">
+      <li>
+        <time>2024-2025</time>
+        <div>
+          <h3>Baccalauréat en Sciences Expérimentales</h3>
+          <p>Lycée Khaled Ibn Walid- Douar-Hicher Manouba</p>
+        </div>
+      </li>
+      <li>
+        <time>2025-Aujourd'hui</time>
+        <div>
+          <h3>Business Computing</h3>
+          <p>ESSECT</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="projets">
+    <h2>Projets</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Travaux dirigés SQL</h3>
+        <p>Requêtes d'interrogation sur Oracle : sélections, jointures, regroupements et sous-requêtes.</p>
+      </article>
+      <article class="project">
+        <h3>Mamie Pillule</h3>
+        <p>Une application pour aider les patients et les personnes âgées à mieux gérer leurs médicaments et maladies, et à mieux prendre soin d'eux-même</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Une question ou une proposition ? Écris-moi, je réponds rapidement.</p>
+    <ul class="contact-list">
+      <li>E-mail : <a href="mailto:ton.email@exemple.com">hamdisalma398@gmail.com</a></li>
+      <li>LinkedIn : <a href="https://www.linkedin.com/in/ton-profil">linkedin.com/in/Salma Hamdi</a></li>
+      <li>Téléphone: +216 23690645</li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Hamdi Salma</footer>
+
+</main>
+</body>
+</html>
